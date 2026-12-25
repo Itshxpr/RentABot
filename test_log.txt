@@ -1,0 +1,7 @@
+Test | Input/file | Expected | Actual | Result
+1 | missing.txt; option 2, yes, B3 | Starts empty; $1125 ($25 + $100 + $1000) | File not found message; starts empty; Final price: $1125 | Pass
+2 | Option 3, no; reject B4, accept A5 | $1040 ($40 + $0 + $1000); B4 stays open | Invalid dock B4 rejected; A5 accepted; Final price: $1040 | Pass
+3 | Option 4, yes; second Option 4 rejected without add-on prompt | $1160 ($60 + $100 + $1000); second Butler attempt blocked; [X] on map | Final price: $1160; second Butler attempt blocked; [X] shown | Pass
+4 | prebooked-rentals.txt (unchanged) | 4 accepted, 3 skipped; B2, A1, [X] rented; Remote 1/100 | 4 accepted, 3 skipped; B2, A1, [X] rented; Remote 1/100 | Pass
+5 | remote-capacity.txt (99 lines); Option 1 yes; Option 1 again | 99 accepted, 0 skipped; $1110; 100/100; second Option 1 full before add-on | 99 accepted, 0 skipped; Final price: $1110; 100/100; full before add-on | Pass
+6 | student-rentals.txt; invalid menu '9' then '1', option '2', dock '0', then '2' map | 3 accepted, 6 skipped; invalid menu rejected; canceled dock leaves map unchanged | 3 accepted, 6 skipped; invalid menu reprompted; dock 0 canceled cleanly; map unchanged | Pass

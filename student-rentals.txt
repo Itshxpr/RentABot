@@ -1,0 +1,9 @@
+HELPER, no, B1
+DELUXE, yes, C3
+REMOTE, no, -
+ANDROID, yes, -
+HELPER, yes, A2
+DELUXE, no, B2
+HELPER, maybe, B3
+HELPER, no, B1
+REMOTE, yes

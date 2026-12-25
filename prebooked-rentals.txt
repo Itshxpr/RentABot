@@ -1,0 +1,7 @@
+HELPER, yes, B2
+DELUXE, no, A1
+REMOTE, yes,-
+BUTLER, no,-
+CYBORG, no,-
+HELPER, no, B2
+DELUXE, yes
